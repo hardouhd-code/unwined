@@ -1716,17 +1716,6 @@ export const BOIR_CATALOG = [
     "y": "Rouge"
   },
   {
-    "t": "Domaine du Joncas - Terrasses du Larzac 2019",
-    "p": 16.99,
-    "v": "Boir shop",
-    "u": "https://boir.be/fr/products/domaine-du-joncas-terrasses-du-larzac-2019",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/4a864296afbe30e23d1540c1affd376e.png?v=1733410344",
-    "r": "Languedoc-Roussillon",
-    "c": "France",
-    "a": "DOC",
-    "y": "Rouge"
-  },
-  {
     "t": "Domaine du Pavillon - Aloxe-Corton 1er Cru \"Clos des Maréchaudes\" 2023",
     "p": 69.95,
     "v": "MAISON ALBERT BICHOT SARL",
@@ -2099,6 +2088,17 @@ export const BOIR_CATALOG = [
     "c": "Autre",
     "a": "N/A",
     "y": "Rouge"
+  },
+  {
+    "t": "Dorgó \"Tokaji Édes Szamorodni\" 2018",
+    "p": 22.8,
+    "v": "COMPAGNIE MEDOCAINE DES GRANDS CRUS",
+    "u": "https://boir.be/fr/products/dorgo-tokaji-edes-szamorodni-2018",
+    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/1002dd60d726aa9dc75292f076647b93.png?v=1795702584",
+    "r": "Bordeaux",
+    "c": "Georgie",
+    "a": "DOC",
+    "y": "Autre"
   },
   {
     "t": "Dry Creek Vineyard \"Cabernet Sauvignon\" 2018",
@@ -2552,17 +2552,6 @@ export const BOIR_CATALOG = [
     "y": "Blanc"
   },
   {
-    "t": "Jean Chartron - Bourgogne \"Pinot Noir Vieilles Vignes\" 2022",
-    "p": 23.95,
-    "v": "GENESTIERE ST ANTHELME SCEA",
-    "u": "https://boir.be/fr/products/jean-chartron-bourgogne-pinot-noir-vieilles-vignes-2022",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/ChartronPN.png?v=1769519414",
-    "r": "Bourgogne",
-    "c": "France",
-    "a": "N/A",
-    "y": "Blanc"
-  },
-  {
     "t": "Jean Chartron - Chassagne-Montrachet 2022",
     "p": 73.1,
     "v": "BOIR.",
@@ -2891,17 +2880,6 @@ export const BOIR_CATALOG = [
     "c": "Autre",
     "a": "N/A",
     "y": "Rosé"
-  },
-  {
-    "t": "La Farra - Valdobbiadene Prosecco Superiore \"Rive di Farra di Soligo Millesimato\" Extra Brut 2022",
-    "p": 13.75,
-    "v": "WINCO NV",
-    "u": "https://boir.be/fr/products/la-farra-valdobbiadene-prosecco-superiore-rive-di-farra-di-soligo-millesimato-extra-brut",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/b9bdb88448e0239ecd0dba564c78f995.png?v=1733264116",
-    "r": "Champagne",
-    "c": "Italie",
-    "a": "PROSECCO",
-    "y": "Effervescent"
   },
   {
     "t": "La Farra - Valdobbiadene Prosecco Superiore \"Rive di Farra di Soligo Millesimato\" Extra Brut 2025",
@@ -3759,6 +3737,17 @@ export const BOIR_CATALOG = [
     "r": "Toscane",
     "c": "Italie",
     "a": "CHIANTI CLASSICO",
+    "y": "Rouge"
+  },
+  {
+    "t": "Tenuta di Gracciano della Seta - Vino Nobile di Montepulciano 2023",
+    "p": 14.95,
+    "v": "Della Seta S.S Società Agricola",
+    "u": "https://boir.be/fr/products/tenuta-di-gracciano-della-seta-vino-nobile-di-montepulciano-2023",
+    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/3ff9bd5527ac155dfe201741e9ad4007_c3f67eef-9fdf-459f-aeb0-6db390c4f7bc.png?v=1788863285",
+    "r": "Toscane",
+    "c": "Italie",
+    "a": "N/A",
     "y": "Rouge"
   },
   {
