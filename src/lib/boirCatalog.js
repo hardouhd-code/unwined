@@ -1694,17 +1694,6 @@ export const BOIR_CATALOG = [
     "y": "Autre"
   },
   {
-    "t": "Domaine du Clos Frantin - Vosne-Romanée 2022",
-    "p": 99,
-    "v": "MAISON ALBERT BICHOT SARL",
-    "u": "https://boir.be/fr/products/domaine-du-clos-frantin-vosne-romanee-2022",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/600028_Bichot.png?v=1769517452",
-    "r": "Autre",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Autre"
-  },
-  {
     "t": "Domaine du Clos Frantin - Vosne-Romanée 2023",
     "p": 99.95,
     "v": "MAISON ALBERT BICHOT SARL",
