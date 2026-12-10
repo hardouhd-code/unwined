@@ -577,9 +577,9 @@ export const BOIR_CATALOG = [
     "v": "EARL FABRICE ET VALERIE CLOSSET",
     "u": "https://boir.be/fr/products/champ-divin-cremant-de-jura-zero-dosage-2023",
     "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/ChampDivin-ZeroDosage23Jura.png?v=1787927871",
-    "r": "Autre",
+    "r": "Champagne",
     "c": "France",
-    "a": "N/A",
+    "a": "CHAMPAGNE",
     "y": "Effervescent"
   },
   {
@@ -2139,6 +2139,17 @@ export const BOIR_CATALOG = [
     "v": "PERRIN ET FILS SASU",
     "u": "https://boir.be/fr/products/emiliana-organic-vineyards-salvaje-syrah-roussanne-2021",
     "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/a2d3d62e96d8c3d841a06d29ddb7bd8f.png?v=1733322831",
+    "r": "Autre",
+    "c": "Autre",
+    "a": "N/A",
+    "y": "Rouge"
+  },
+  {
+    "t": "Ensis - Taurasi \"Vesevo\" 2013",
+    "p": 14.95,
+    "v": "Boir shop",
+    "u": "https://boir.be/fr/products/ensis-taurasi-vesevo-2013",
+    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/bae26ffde39bc69bd6d010dbac68e0d0.png?v=1733323400",
     "r": "Autre",
     "c": "Autre",
     "a": "N/A",
