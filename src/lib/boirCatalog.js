@@ -1375,6 +1375,17 @@ export const BOIR_CATALOG = [
     "y": "Rouge"
   },
   {
+    "t": "Domaine Brusset - Gigondas \"Tradition Le Grand Montmirail\" 2022",
+    "p": 18.89,
+    "v": "Boir shop",
+    "u": "https://boir.be/fr/products/domaine-brusset-gigondas-tradition-le-grand-montmirail-2022",
+    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/36f2865f80d1e1144fd68d5d95c105e3.png?v=1733411103",
+    "r": "Rhône",
+    "c": "Autre",
+    "a": "GIGONDAS",
+    "y": "Rouge"
+  },
+  {
     "t": "Domaine Couly-Dutheil - Chinon \"La Baronnie\" 2019",
     "p": 14.75,
     "v": "BOIR.",
