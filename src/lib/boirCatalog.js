@@ -1375,17 +1375,6 @@ export const BOIR_CATALOG = [
     "y": "Rouge"
   },
   {
-    "t": "Domaine Brusset - Gigondas \"Tradition Le Grand Montmirail\" 2022",
-    "p": 18.89,
-    "v": "Boir shop",
-    "u": "https://boir.be/fr/products/domaine-brusset-gigondas-tradition-le-grand-montmirail-2022",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/36f2865f80d1e1144fd68d5d95c105e3.png?v=1733411103",
-    "r": "Rhône",
-    "c": "Autre",
-    "a": "GIGONDAS",
-    "y": "Rouge"
-  },
-  {
     "t": "Domaine Couly-Dutheil - Chinon \"La Baronnie\" 2019",
     "p": 14.75,
     "v": "BOIR.",
@@ -2150,17 +2139,6 @@ export const BOIR_CATALOG = [
     "v": "PERRIN ET FILS SASU",
     "u": "https://boir.be/fr/products/emiliana-organic-vineyards-salvaje-syrah-roussanne-2021",
     "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/a2d3d62e96d8c3d841a06d29ddb7bd8f.png?v=1733322831",
-    "r": "Autre",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Rouge"
-  },
-  {
-    "t": "Ensis - Taurasi \"Vesevo\" 2013",
-    "p": 14.95,
-    "v": "Boir shop",
-    "u": "https://boir.be/fr/products/ensis-taurasi-vesevo-2013",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/bae26ffde39bc69bd6d010dbac68e0d0.png?v=1733323400",
     "r": "Autre",
     "c": "Autre",
     "a": "N/A",
