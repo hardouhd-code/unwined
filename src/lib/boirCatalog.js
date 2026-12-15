@@ -396,17 +396,6 @@ export const BOIR_CATALOG = [
     "y": "Rouge"
   },
   {
-    "t": "Bodegas Raíces Ibéricas Carlos Ruben \"La Cuna\"",
-    "p": 24.99,
-    "v": "SALIN SAS",
-    "u": "https://boir.be/fr/products/bodegas-raices-ibericas-carlos-ruben-la-cuna",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/b7def2c8bccb9052a313393a96b52196.png?v=1733423063",
-    "r": "Autre",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Rouge"
-  },
-  {
     "t": "Borie La Vitarèle - Saint-Chinian \"Les Terres Blanches\" 2021",
     "p": 16.5,
     "v": "DOMAINE GRANDES MAISONS SARL",
@@ -1017,17 +1006,6 @@ export const BOIR_CATALOG = [
     "v": "Weinhaus Dr. Corvers-Kauter",
     "u": "https://boir.be/fr/products/corvers-kauter-rheingau-riesling-remastered-r3-2025",
     "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/69126c0df37fc2ec4a9ae0ae91fb5d75_e893eb64-5d31-4781-af75-ec5927281d07.png?v=1795423924",
-    "r": "Autre",
-    "c": "Allemagne",
-    "a": "N/A",
-    "y": "Blanc"
-  },
-  {
-    "t": "Corvers Kauter - Rheingau \"Weissburgunder-Chardonnay\" 2025",
-    "p": 15.95,
-    "v": "Weinhaus Dr. Corvers-Kauter",
-    "u": "https://boir.be/fr/products/corvers-kauter-rheingau-weissburgunder-chardonnay-2025",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/e1411540d80e9e7ee17b720859c61a46.png?v=1788345231",
     "r": "Autre",
     "c": "Allemagne",
     "a": "N/A",
@@ -3008,17 +2986,6 @@ export const BOIR_CATALOG = [
     "v": "PERRIN ET FILS SASU",
     "u": "https://boir.be/fr/products/leconfield-cabernet-sauvignon-2018",
     "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/ca96f006243e4925b485655a4dc34707.png?v=1733410600",
-    "r": "Autre",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Rouge"
-  },
-  {
-    "t": "Leeuwenkuil \"Reserve Red\" 2019",
-    "p": 14.95,
-    "v": "CANALS & MUNNE SL",
-    "u": "https://boir.be/fr/products/leeuwenkuil-reserve-red-2019",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/819caea6420aae8b06ff831f84c2aa22.png?v=1733406981",
     "r": "Autre",
     "c": "Autre",
     "a": "N/A",
