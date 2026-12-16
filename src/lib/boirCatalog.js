@@ -1023,7 +1023,7 @@ export const BOIR_CATALOG = [
     "y": "Blanc"
   },
   {
-    "t": "Corvers Kauter - Sekt \"Riesling\" Zero Dosage 2024",
+    "t": "Corvers Kauter - Sekt \"Riesling\" Zero-Dosage 2024",
     "p": 19.95,
     "v": "Weinhaus Dr. Corvers-Kauter",
     "u": "https://boir.be/fr/products/corvers-kauter-sekt-riesling-zero-dosage-2024",
@@ -1292,6 +1292,17 @@ export const BOIR_CATALOG = [
     "v": "Domaine Bouchié Chatellier",
     "u": "https://boir.be/fr/products/domaine-bouchie-chatellier-pouilly-fume-les-rochailles-silex-2025",
     "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/600494_Bouchie-Chatellier.png?v=1788160948",
+    "r": "Autre",
+    "c": "Autre",
+    "a": "N/A",
+    "y": "Blanc"
+  },
+  {
+    "t": "Domaine Brial \"Chardonnay Latitude\" 2025",
+    "p": 9.95,
+    "v": "VIGNOBLES DOM BRIAL",
+    "u": "https://boir.be/fr/products/domaine-brial-chardonnay-latitude-2025",
+    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/24abd258dd17db25534c3fa87b0a4af5.png?v=1797417965",
     "r": "Autre",
     "c": "Autre",
     "a": "N/A",
