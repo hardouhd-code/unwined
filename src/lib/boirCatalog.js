@@ -11,17 +11,6 @@ export const BOIR_CATALOG = [
     "y": "Effervescent"
   },
   {
-    "t": "Albert Bichot - Gevrey-Chambertin \"Les Evocelles\" 2023",
-    "p": 79.95,
-    "v": "MAISON ALBERT BICHOT SARL",
-    "u": "https://boir.be/fr/products/albert-bichot-gevrey-chambertin-les-evocelles-2023",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/Evocelles.png?v=1773232819",
-    "r": "Bourgogne",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Blanc"
-  },
-  {
     "t": "Albert Bichot - Hautes-Côtes de Nuits 2022",
     "p": 24.95,
     "v": "MAISON ALBERT BICHOT SARL",
@@ -2649,17 +2638,6 @@ export const BOIR_CATALOG = [
     "c": "Autre",
     "a": "N/A",
     "y": "Blanc"
-  },
-  {
-    "t": "Jörg Geiger \"37°\"",
-    "p": 18.5,
-    "v": "CHACALLI FINE WINE SOCIETY NV",
-    "u": "https://boir.be/fr/products/jorg-geiger-37",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/871a6a265707f89e988c29992fb80e3e.png?v=1794927283",
-    "r": "Autre",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Rouge"
   },
   {
     "t": "Jörg Geiger \"Blanc de Blancs\"",
