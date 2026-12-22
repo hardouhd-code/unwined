@@ -1155,17 +1155,6 @@ export const BOIR_CATALOG = [
     "y": "Blanc"
   },
   {
-    "t": "Domaine Augustin - Collioure \"Adeodat\" 2019",
-    "p": 27.45,
-    "v": "JOANNE SAS",
-    "u": "https://boir.be/fr/products/domaine-augustin-collioure-adeodat-2020",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/32443a8706f47e76a63c1574cf48bbc0.png?v=1733413305",
-    "r": "Autre",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Rouge"
-  },
-  {
     "t": "Domaine Augustin - Collioure \"Adeodat\" 2020",
     "p": 27.95,
     "v": "S DELAFONT ARTISAN NEGOCIANT",
@@ -1501,17 +1490,6 @@ export const BOIR_CATALOG = [
     "v": "DOMAINE DE SUREMAIN",
     "u": "https://boir.be/fr/products/domaine-de-suremain-mercurey-1er-cru-clos-l-eveque-2023",
     "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/f19d86f1e669918852f936017029721a.webp?v=1778498951",
-    "r": "Bourgogne",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Rouge"
-  },
-  {
-    "t": "Domaine de Suremain - Mercurey 1er Cru \"En Sazenay\" 2020",
-    "p": 35.49,
-    "v": "Boir shop",
-    "u": "https://boir.be/fr/products/domaine-de-suremain-mercurey-1er-cru-en-sazenay-2020",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/bcb6c09ae5138a1a56540da566f720da.png?v=1733467016",
     "r": "Bourgogne",
     "c": "Autre",
     "a": "N/A",
@@ -2079,17 +2057,6 @@ export const BOIR_CATALOG = [
     "y": "Blanc"
   },
   {
-    "t": "El Coto de Rioja \"Coto Real Reserva\" 2019",
-    "p": 19.95,
-    "v": "Boir shop",
-    "u": "https://boir.be/fr/products/el-coto-de-rioja-coto-real-reserva-2019",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/a5d14bd24b8ec93dec449821358d2b0e.png?v=1733411313",
-    "r": "Rioja",
-    "c": "Espagne",
-    "a": "RIOJA",
-    "y": "Blanc"
-  },
-  {
     "t": "El Coto de Rioja \"Tempranillo 875 m\" 2021",
     "p": 14.5,
     "v": "BARON DE LEY SA",
@@ -2638,6 +2605,17 @@ export const BOIR_CATALOG = [
     "c": "Autre",
     "a": "N/A",
     "y": "Blanc"
+  },
+  {
+    "t": "Jörg Geiger \"37°\"",
+    "p": 18.5,
+    "v": "CHACALLI FINE WINE SOCIETY NV",
+    "u": "https://boir.be/fr/products/jorg-geiger-37",
+    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/871a6a265707f89e988c29992fb80e3e.png?v=1794927283",
+    "r": "Autre",
+    "c": "Autre",
+    "a": "N/A",
+    "y": "Rouge"
   },
   {
     "t": "Jörg Geiger \"Blanc de Blancs\"",
