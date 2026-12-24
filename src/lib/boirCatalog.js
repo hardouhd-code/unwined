@@ -495,17 +495,6 @@ export const BOIR_CATALOG = [
     "y": "Rouge"
   },
   {
-    "t": "Cave de Crouseilles - Cahors \"Crouzeilles-Côte Abeilles\" 2018",
-    "p": 29.95,
-    "v": "VIGNOBLES JP HEMBISE SARL",
-    "u": "https://boir.be/fr/products/cave-de-crouseilles-cahors-crouzeilles-cote-abeilles-2018",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/ffd1b59e8814e22efe3d38fd6b6a4f71.png?v=1733423092",
-    "r": "Autre",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Rouge"
-  },
-  {
     "t": "Cave de Crouseilles - Pacherenc du Vic-Bilh \"Grains de Roy\" 2020",
     "p": 12.49,
     "v": "Boir shop",
