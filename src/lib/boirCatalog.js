@@ -2926,17 +2926,6 @@ export const BOIR_CATALOG = [
     "y": "Rouge"
   },
   {
-    "t": "Le Petit Smith Haut Lafitte 2022",
-    "p": 34.95,
-    "v": "ROLAND COIFFE & ASSOCIES",
-    "u": "https://boir.be/fr/products/le-petit-smith-haut-lafitte-2022",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/92b18d1fe3b2bf851c20702739a32556.png?v=1794935948",
-    "r": "Autre",
-    "c": "Autre",
-    "a": "N/A",
-    "y": "Rouge"
-  },
-  {
     "t": "Leconfield \"Cabernet Sauvignon\" 2018",
     "p": 17.8,
     "v": "PERRIN ET FILS SASU",
