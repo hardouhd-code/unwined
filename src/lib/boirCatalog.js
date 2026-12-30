@@ -176,17 +176,6 @@ export const BOIR_CATALOG = [
     "y": "Blanc"
   },
   {
-    "t": "Aubert & Mathieu \"Grouve Rosé\"",
-    "p": 12.95,
-    "v": "BOIR.",
-    "u": "https://boir.be/fr/products/aubert-mathieu-grouve-rose",
-    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/1431d4e3045608ef912d1af4488e59cd.png?v=1736975811",
-    "r": "Languedoc-Roussillon",
-    "c": "France",
-    "a": "DOC",
-    "y": "Effervescent"
-  },
-  {
     "t": "Azienda Vinicola Cantele - Salento \"Amativo\" 2023",
     "p": 20.95,
     "v": "AZIENDA VINICOLA CANTELE SRL",
