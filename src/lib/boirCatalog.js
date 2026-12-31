@@ -2035,6 +2035,17 @@ export const BOIR_CATALOG = [
     "y": "Blanc"
   },
   {
+    "t": "El Coto de Rioja \"Coto Real Reserva\" 2019",
+    "p": 19.95,
+    "v": "Boir shop",
+    "u": "https://boir.be/fr/products/el-coto-de-rioja-coto-real-reserva-2019",
+    "img": "https://cdn.shopify.com/s/files/1/0860/4893/2174/files/a5d14bd24b8ec93dec449821358d2b0e.png?v=1733411313",
+    "r": "Rioja",
+    "c": "Espagne",
+    "a": "RIOJA",
+    "y": "Blanc"
+  },
+  {
     "t": "El Coto de Rioja \"Tempranillo 875 m\" 2021",
     "p": 14.5,
     "v": "BARON DE LEY SA",
